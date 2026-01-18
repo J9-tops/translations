@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+.intlayer/cache
+.intlayer/main
+.intlayer/main/*
+.intlayer/remote_dictionary
