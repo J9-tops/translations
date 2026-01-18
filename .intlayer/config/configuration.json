@@ -1,0 +1,148 @@
+{
+  "internationalization": {
+    "locales": [
+      "en",
+      "fr"
+    ],
+    "requiredLocales": [
+      "en",
+      "fr"
+    ],
+    "strictMode": "inclusive",
+    "defaultLocale": "en"
+  },
+  "routing": {
+    "mode": "prefix-no-default",
+    "storage": [
+      "cookie",
+      "header"
+    ],
+    "basePath": ""
+  },
+  "content": {
+    "fileExtensions": [
+      ".content.ts",
+      ".content.js",
+      ".content.cjs",
+      ".content.cjx",
+      ".content.mjs",
+      ".content.mjx",
+      ".content.json",
+      ".content.json5",
+      ".content.jsonc",
+      ".content.tsx",
+      ".content.jsx"
+    ],
+    "baseDir": "/home/user/repos/translations",
+    "excludedPath": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/.intlayer/**",
+      "**/.next/**",
+      "**/.nuxt/**",
+      "**/.expo/**",
+      "**/.vercel/**",
+      "**/.turbo/**",
+      "**/.tanstack/**"
+    ],
+    "watch": true,
+    "contentDir": [
+      "/home/user/repos/translations"
+    ],
+    "moduleAugmentationDir": "/home/user/repos/translations/.intlayer/types",
+    "unmergedDictionariesDir": "/home/user/repos/translations/.intlayer/unmerged_dictionary",
+    "remoteDictionariesDir": "/home/user/repos/translations/.intlayer/remote_dictionary",
+    "dictionariesDir": "/home/user/repos/translations/.intlayer/dictionary",
+    "dynamicDictionariesDir": "/home/user/repos/translations/.intlayer/dynamic_dictionary",
+    "fetchDictionariesDir": "/home/user/repos/translations/.intlayer/fetch_dictionary",
+    "typesDir": "/home/user/repos/translations/.intlayer/types",
+    "mainDir": "/home/user/repos/translations/.intlayer/main",
+    "configDir": "/home/user/repos/translations/.intlayer/config",
+    "cacheDir": "/home/user/repos/translations/.intlayer/cache",
+    "watchedFilesPattern": [
+      "/**/*.content.ts",
+      "/**/*.content.js",
+      "/**/*.content.cjs",
+      "/**/*.content.cjx",
+      "/**/*.content.mjs",
+      "/**/*.content.mjx",
+      "/**/*.content.json",
+      "/**/*.content.json5",
+      "/**/*.content.jsonc",
+      "/**/*.content.tsx",
+      "/**/*.content.jsx"
+    ],
+    "watchedFilesPatternWithPath": [
+      "/home/user/repos/translations/**/*.content.ts",
+      "/home/user/repos/translations/**/*.content.js",
+      "/home/user/repos/translations/**/*.content.cjs",
+      "/home/user/repos/translations/**/*.content.cjx",
+      "/home/user/repos/translations/**/*.content.mjs",
+      "/home/user/repos/translations/**/*.content.mjx",
+      "/home/user/repos/translations/**/*.content.json",
+      "/home/user/repos/translations/**/*.content.json5",
+      "/home/user/repos/translations/**/*.content.jsonc",
+      "/home/user/repos/translations/**/*.content.tsx",
+      "/home/user/repos/translations/**/*.content.jsx"
+    ],
+    "outputFilesPatternWithPath": "/home/user/repos/translations/.intlayer/dictionary/**/*.json"
+  },
+  "editor": {
+    "applicationURL": "http://localhost:5173",
+    "editorURL": "http://localhost:8000",
+    "cmsURL": "https://app.intlayer.org",
+    "backendURL": "https://back.intlayer.org",
+    "port": 8000,
+    "enabled": true,
+    "dictionaryPriorityStrategy": "local_first",
+    "liveSync": true,
+    "liveSyncPort": 4000,
+    "liveSyncURL": "http://localhost:4000"
+  },
+  "log": {
+    "mode": "default",
+    "prefix": "\u001b[38;5;239m[intlayer] \u001b[0m"
+  },
+  "ai": {},
+  "build": {
+    "mode": "auto",
+    "importMode": "static",
+    "traversePattern": [
+      "**/*.{tsx,ts,js,mjs,cjs,jsx,mjx,cjx,vue,svelte,svte}",
+      "!**/node_modules/**"
+    ],
+    "outputFormat": [
+      "cjs",
+      "esm"
+    ],
+    "cache": true
+  },
+  "compiler": {
+    "enabled": true,
+    "transformPattern": [
+      "**/*.{ts,tsx,jsx,js,cjs,mjs,mjx,cjx,svelte,vue}"
+    ],
+    "excludePattern": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/.next/**",
+      "**/.nuxt/**",
+      "**/.expo/**",
+      "**/.vercel/**",
+      "**/.turbo/**",
+      "**/.tanstack/**",
+      "**/*.stories.ts",
+      "**/*.test.ts"
+    ],
+    "outputDir": "./compiler"
+  },
+  "dictionary": {
+    "fill": true
+  },
+  "metadata": {
+    "name": "Intlayer",
+    "version": "7.5.14",
+    "doc": "https://intlayer.org/docs"
+  }
+}

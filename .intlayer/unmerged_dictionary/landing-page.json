@@ -1,0 +1,42 @@
+[
+  {
+    "key": "landing-page",
+    "content": {
+      "heroSection": {
+        "title": {
+          "nodeType": "translation",
+          "translation": {
+            "en": "Welcome to Our Websiw",
+            "fr": "Bienvenue sur notre site Web"
+          }
+        },
+        "subtitle": {
+          "nodeType": "translation",
+          "translation": {
+            "en": "This is the hero section description.",
+            "fr": "Ceci est la description de la section héros."
+          }
+        }
+      },
+      "featuresSection": {
+        "title": {
+          "nodeType": "translation",
+          "translation": {
+            "en": "Our Features",
+            "fr": "Nos Fonctionnalités"
+          }
+        },
+        "description": {
+          "nodeType": "translation",
+          "translation": {
+            "en": "Start your journey with us today.",
+            "fr": "Commencez votre voyage avec nous aujourd'hui."
+          }
+        }
+      }
+    },
+    "localId": "landing-page::local::src/landing.content.ts",
+    "location": "local",
+    "filePath": "src/landing.content.ts"
+  }
+]
